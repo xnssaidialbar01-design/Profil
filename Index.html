@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ucapan Hari Raya 1445 H</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Amiri:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2E7D32; /* Hijau穆斯里 */
+            --gold: #FFD700;    /* Emas */
+            --dark: #1a1a1a;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            color: var(--white);
+        }
+
+        /* Latar Belakang Orleans (Bintang/Decorasi) */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 2px),
+                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 3px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+            z-index: -1;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            margin: 20px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--white);
+        }
+
+        p {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            color: #ddd;
+        }
+
+        .ketupat-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            display: inline-block;
+            animation: swing 2s infinite ease-in-out;
+        }
+
+        @keyframes swing {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+
+        /* Form Styles */
+        .input-group {
+            margin-top: 20px;
+            display: none; /* Default disembunyikan, JS akan menampilkannya */
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 2px solid var(--gold);
+            background: rgba(255, 255, 255, 0.9);
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 15px;
+            outline: none;
+            color: var(--dark);
+        }
+
+        button {
+            background: var(--gold);
+            color: var(--dark);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 1rem;
+            width: 100%;
+        }
+
+        button:hover {
+            background: #e6c200;
+            transform: scale(1.02);
+        }
+
+        /* Hasil (Link) */
+        .result-box {
+            display: none;
+            margin-top: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            border-radius: 10px;
+            word-break: break-all;
+        }
+
+        .link-display {
+            font-family: monospace;
+            color: var(--gold);
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+        }
+
+        .copy-btn {
+            background: transparent;
+            border: 1px solid var(--white);
+            color: var(--white);
+            margin-top: 5px;
+        }
+        
+        .copy-btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* Tampilan Jika Dibuka Oleh Orang Lain */
+        .greeting-message {
+            display: none;
+            animation: popUp 0.5s ease;
+        }
+
+        @keyframes popUp {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .sender-name {
+            color: var(--gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 0.7rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <div class="container">
+        <div class="ketupat-icon">🏮</div>
+        
+        <!-- Tampilan Utama (Pembuat Ucapan) -->
+        <div id="creator-view">
+            <div class="arabic-text">عيد مبارك</div>
+            <h1>Mohon Maaf Lahir & Batin</h1>
+            <p>Buat ucapan lebaranmu yang unik dan sebarkan ke orang tersayang.</p>
+            
+            <div class="input-group" style="display: block;">
+                <input type="text" id="namaPengirim" placeholder="Masukkan Namamu..." maxlength="20">
+                <button onclick="generateLink()">Buat Link Ucapan</button>
+            </div>
+
+            <div class="result-box" id="resultBox">
+                <p>Bagikan link ini:</p>
+                <div class="link-display" id="linkDisplay"></div>
+                <button class="copy-btn" onclick="copyLink()">Salin Link</button>
+            </div>
+        </div>
+
+        <!-- Tampilan Tamu (Penerima Ucapan) -->
+        <div id="guest-view" class="greeting-message">
+            <div class="arabic-text">عيد مبارك</div>
+            <h1>Selamat Hari Raya<br>Idul Fitri 1445 H</h1>
+            <p>Dengan rendah hati, <span id="fromName" class="sender-name"></span></p>
+            <p>mengucapkan:</p>
+            <h2 style="color: var(--gold); margin: 20px 0;">Mohon Maaf Lahir dan Batin</h2>
+            <p>Taqqobbal minnaa yaa khoirroin!</p>
+            
+            <div class="input-group" style="display: block;">
+                <p style="font-size: 0.8rem; margin-top: 20px;">Buat ucapanmu juga:</p>
+                <input type="text" id="namaPengirim2" placeholder="Masukkan Namamu..." maxlength="20">
+                <button onclick="generateLink2()">Buat Link</button>
+            </div>
+             <div class="result-box" id="resultBox2">
+                <div class="link-display" id="linkDisplay2"></div>
+                <button class="copy-btn" onclick="copyLink2()">Salin Link</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2024 Selamat Hari Raya
+        </div>
+    </div>
+
+    <script>
+        // Fungsi untuk mendapatkan parameter dari URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const namaTamu = urlParams.get('to');
+
+        // Jika ada parameter 'to', maka tampilkan tampilan tamu
+        if (namaTamu) {
+            document.getElementById('creator-view').style.display = 'none';
+            document.getElementById('guest-view').style.display = 'block';
+            document.getElementById('fromName').innerText = decodeURIComponent(namaTamu);
+            document.title = "Ucapan dari " + decodeURIComponent(namaTamu);
+        }
+
+        // Fungsi Membuat Link (Untuk Tampilan Creator)
+        function generateLink() {
+            const nama = document.getElementById('namaPengirim').value;
+            if(nama.trim() === "") {
+                alert("Silakan masukkan nama terlebih dahulu!");
+                return;
+            }
+            
+            // Dapatkan URL saat ini + parameter nama
+            const baseUrl = window.location.href.split('?')[0];
+            const fullUrl = `${baseUrl}?to=${encodeURIComponent(nama)}`;
+            
+            document.getElementById('linkDisplay').innerText = fullUrl;
+            document.getElementById('resultBox').style.display = 'block';
+        }
+
+        // Fungsi Membuat Link (Untuk Tampilan Tamu yang ingin membuat sendiri)
+        function generateLink2() {
+            const nama = document.getElementById('namaPengirim2').value;
+            if(nama.trim() === "") {
+                alert("Silakan masukkan nama terlebih dahulu!");
+                return;
+            }
+            
+            const baseUrl = window.location.href.split('?')[0];
+            const fullUrl = `${baseUrl}?to=${encodeURIComponent(nama)}`;
+            
+            document.getElementById('linkDisplay2').innerText = fullUrl;
+            document.getElementById('resultBox2').style.display = 'block';
+        }
+
+        // Fungsi Copy Link
+        function copyLink() {
+            const linkText = document.getElementById('linkDisplay').innerText;
+            navigator.clipboard.writeText(linkText).then(() => {
+                alert("Link berhasil disalin! Silakan bagikan.");
+            });
+        }
+        
+        function copyLink2() {
+            const linkText = document.getElementById('linkDisplay2').innerText;
+            navigator.clipboard.writeText(linkText).then(() => {
+                alert("Link berhasil disalin! Silakan bagikan.");
+            });
+        }
+    </script>
+</body>
+</html>
